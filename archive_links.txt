@@ -6208,3 +6208,7 @@ https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/
 https://www.techspot.com/news/114725-fake-roblox-cheats-delivering-password-stealing-malware-family.html
 https://securityboulevard.com/2026/11/data-breach-fines-are-small-slow-and-under-appeal/
 https://www.androidpolice.com/replicating-googles-safety-check-on-other-android-phones-for-free/
+https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/
+https://databreaches.net/2026/11/28/hong-kongs-smartplay-data-breach-potentially-exposes-90k-users/
+https://github.com/t43w41t3w01f/OSINT-Tool
+https://www.computerworld.com/article/4254145/1password-data-breach-included-some-customer-info-internal-source-code-2.html
