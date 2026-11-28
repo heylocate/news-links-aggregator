@@ -6212,3 +6212,8 @@ https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-
 https://databreaches.net/2026/11/28/hong-kongs-smartplay-data-breach-potentially-exposes-90k-users/
 https://github.com/t43w41t3w01f/OSINT-Tool
 https://www.computerworld.com/article/4254145/1password-data-breach-included-some-customer-info-internal-source-code-2.html
+https://github.com/AnshumanAtrey/fastpeoplesearch-scraper
+https://github.com/AnshumanAtrey/upi-id-osint
+https://github.com/bubee681-dev/unlockpop
+https://github.com/droogdkpw-commits/shadowlead-osint
+https://www.engadget.com/2326024/android-auto-navigation-apps-could-be-using-not-google-maps/

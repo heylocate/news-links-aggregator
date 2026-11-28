@@ -1,19 +1,22 @@
 {
-  "Phone Lookup": [],
+  "Phone Lookup": [
+    "https://github.com/bubee681-dev/unlockpop"
+  ],
   "Number / Device Tracking": [],
   "Parental Control": [],
   "Background Check": [],
-  "People Search": [],
-  "Address Lookup": [],
+  "People Search": [
+    "https://github.com/AnshumanAtrey/fastpeoplesearch-scraper"
+  ],
+  "Address Lookup": [
+    "https://www.engadget.com/2326024/android-auto-navigation-apps-could-be-using-not-google-maps/"
+  ],
   "Image Search": [],
   "Email Lookup": [],
-  "Security & Anti-Abuse": [
-    "https://databreaches.net/2026/11/28/hong-kongs-smartplay-data-breach-potentially-exposes-90k-users/",
-    "https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/",
-    "https://www.computerworld.com/article/4254145/1password-data-breach-included-some-customer-info-internal-source-code-2.html"
-  ],
+  "Security & Anti-Abuse": [],
   "OSINT & Open Source Intelligence": [
-    "https://github.com/t43w41t3w01f/OSINT-Tool"
+    "https://github.com/AnshumanAtrey/upi-id-osint",
+    "https://github.com/droogdkpw-commits/shadowlead-osint"
   ],
   "Number Utilities & International": [],
   "Monitoring / Spy Apps": [],
