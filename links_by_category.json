@@ -1,22 +1,23 @@
 {
   "Phone Lookup": [
-    "https://github.com/bubee681-dev/unlockpop"
+    "https://github.com/rilwanadegbite16/NTK-CallShield"
   ],
   "Number / Device Tracking": [],
-  "Parental Control": [],
-  "Background Check": [],
-  "People Search": [
-    "https://github.com/AnshumanAtrey/fastpeoplesearch-scraper"
+  "Parental Control": [
+    "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/"
   ],
+  "Background Check": [],
+  "People Search": [],
   "Address Lookup": [
-    "https://www.engadget.com/2326024/android-auto-navigation-apps-could-be-using-not-google-maps/"
+    "https://www.engadget.com/2326059/how-get-warnings-speed-cameras-android-auto/"
   ],
   "Image Search": [],
   "Email Lookup": [],
-  "Security & Anti-Abuse": [],
+  "Security & Anti-Abuse": [
+    "https://www.techradar.com/vpn/vpn-services/four-cheapest-vpn-bundles-black-friday"
+  ],
   "OSINT & Open Source Intelligence": [
-    "https://github.com/AnshumanAtrey/upi-id-osint",
-    "https://github.com/droogdkpw-commits/shadowlead-osint"
+    "https://github.com/ThT0AltayHR/osinterai"
   ],
   "Number Utilities & International": [],
   "Monitoring / Spy Apps": [],
