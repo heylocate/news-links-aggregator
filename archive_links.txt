@@ -6227,3 +6227,10 @@ https://github.com/lakti02/signet
 https://www.androidpolice.com/i-let-google-maps-plan-road-trip-toddler-it-thought-beyond-driving-directions/
 https://www.xda-developers.com/comaps-instead-google-maps-android-auto-road-trip-offline-maps-held-up/
 https://www.xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level/
+https://databreaches.net/2026/11/29/new-balance-japan-data-breach-exposes-3-74-million-customer-records-after-karte-cyberattack/
+https://github.com/alexandromartinez11/OSINT
+https://haveibeenpwned.com/Breach/Decathlon
+https://www.androidpolice.com/google-maps-features-holiday-trip-gemini-custom-lists-download-offline/
+https://www.androidpolice.com/vela-google-open-street-maps-tracking/
+https://www.prnewswire.com/news-releases/surfsharks-new-solution-lets-you-block-scam-calls-before-they-reach-you-302952588.html
+https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/
