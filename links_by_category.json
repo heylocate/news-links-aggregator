@@ -1,37 +1,24 @@
 {
-  "Phone Lookup": [
-    "https://github.com/serrov/Livesklad-Caller-ID"
-  ],
+  "Phone Lookup": [],
   "Number / Device Tracking": [
-    "https://www.androidauthority.com/android-quick-settings-lock-december-update-3741984/"
+    "https://www.xda-developers.com/the-life360-tile-4-pack-is-down-to-3999-its-lowest-price-yet/"
   ],
-  "Parental Control": [
-    "https://www.androidauthority.com/google-december-android-drop-ask-family-link-parental-controls-3741626/",
-    "https://www.digitaltrends.com/phones/android-feature-drop-for-december-brings-a-video-maker-to-google-photos-easier-family-sharing-and-more/",
-    "https://9to5google.com/2026/12/01/google-family-link-chatbot/",
-    "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/"
+  "Parental Control": [],
+  "Background Check": [
+    "https://databreaches.net/2026/12/02/lawmakers-probe-data-security-at-id-verification-firms/",
+    "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
   ],
-  "Background Check": [],
-  "People Search": [
-    "https://www.techradar.com/ai-platforms-assistants/google-is-finally-letting-you-keep-your-search-history-without-having-to-feed-it-to-ai"
-  ],
-  "Address Lookup": [
-    "https://www.engadget.com/2329619/waze-vs-google-maps-which-more-reliable-depends-on-user-location/"
-  ],
+  "People Search": [],
+  "Address Lookup": [],
   "Image Search": [],
   "Email Lookup": [],
   "Security & Anti-Abuse": [
-    "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-    "https://www.techradar.com/pro/security/new-balance-japan-data-breach-spills-data-on-3-7-million-customers",
-    "https://www.androidauthority.com/t-mobile-data-breach-settlement-second-payout-3741921/",
-    "https://www.techradar.com/pro/security/runescape-developer-jagex-reveals-data-breach-tells-users-to-change-their-passwords-immediately",
-    "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
-    "https://databreaches.net/2026/12/01/in-shivam-medisoft-confirms-extortion-demand-amid-alleged-breach-of-13-6m-patient-records/",
-    "https://databreaches.net/2026/12/01/hk-privacy-commissioner-urges-mandatory-data-breach-reporting-after-criticising-large-firms/"
+    "https://www.digitaltrends.com/computing/amazon-restricts-ai-toys-after-safety-tests/",
+    "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+    "https://databreaches.net/2026/12/02/powerschool-data-breach-lawsuit-where-the-student-data-mdl-stands/",
+    "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
   ],
-  "OSINT & Open Source Intelligence": [
-    "https://www.wired.com/story/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates/"
-  ],
+  "OSINT & Open Source Intelligence": [],
   "Number Utilities & International": [],
   "Monitoring / Spy Apps": [],
   "Uncategorized": []
