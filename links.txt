@@ -1,12 +1,6 @@
-## Number / Device Tracking
-https://www.xda-developers.com/the-life360-tile-4-pack-is-down-to-3999-its-lowest-price-yet/
-
-## Background Check
-https://databreaches.net/2026/12/02/lawmakers-probe-data-security-at-id-verification-firms/
-https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/
+## Phone Lookup
+https://github.com/MAJEDX92/AxonCallM92
 
 ## Security & Anti-Abuse
-https://www.digitaltrends.com/computing/amazon-restricts-ai-toys-after-safety-tests/
-https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/
-https://databreaches.net/2026/12/02/powerschool-data-breach-lawsuit-where-the-student-data-mdl-stands/
-https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/
+https://databreaches.net/2026/12/03/za-information-regulator-hits-shoprite-with-popia-notice-over-ransomhouse-2022-data-breach/
+https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html
