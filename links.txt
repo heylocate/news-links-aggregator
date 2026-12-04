@@ -1,7 +1,23 @@
-## Parental Control
-https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/
+## Phone Lookup
+https://github.com/Serebryanskiy/ai-caller
+https://github.com/shettyadithyar76-prog/TruthCall
+https://github.com/lordryn/ChaffSplitter
+
+## Background Check
+https://databreaches.net/2026/12/04/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/
+
+## Address Lookup
+https://www.androidauthority.com/google-maps-ask-maps-ai-road-trip-planner-guide-3741364/
 
 ## Security & Anti-Abuse
-https://www.globenewswire.com/news-release/2026/12/04/3415361/0/en/lifestance-health-data-breach-investigation-edelson-lechtzin-llp-probes-claims-after-hacking-group-leaks-patient-records.html
-https://www.globenewswire.com/news-release/2026/12/04/3415360/0/en/accenture-data-breach-investigation-edelson-lechtzin-llp-probes-potential-claims-after-inc-ransomware-group-claims-data-theft.html
-https://www.techradar.com/ai-platforms-assistants/amazon-acknowledges-that-ai-toys-for-kids-is-a-dangerous-wild-west-its-introducing-tough-new-safety-checks-and-is-already-pulling-toys-from-its-storefronts
+https://www.cnet.com/tech/services-and-software/doordash-ai-data-breach/
+https://www.techradar.com/pro/security/doordash-confirms-data-breach-following-ai-powered-cyberattack-customers-and-contractor-information-reportedly-hit
+https://www.techradar.com/pro/security/nvidia-reportedly-hit-by-another-data-breach-but-its-bosses-apparently-arent-that-bothered
+https://databreaches.net/2026/12/04/powerschool-breach-puts-subcontractor-security-in-focus/
+https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
+https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/
+https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/
+
+## OSINT & Open Source Intelligence
+https://github.com/george4tolik-a11y/nexus-osint
+https://github.com/alexdolbun/cms2026-shaping-tomorrows-markets-osint
