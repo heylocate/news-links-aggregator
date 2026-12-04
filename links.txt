@@ -1,6 +1,7 @@
-## Phone Lookup
-https://github.com/MAJEDX92/AxonCallM92
+## Parental Control
+https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/
 
 ## Security & Anti-Abuse
-https://databreaches.net/2026/12/03/za-information-regulator-hits-shoprite-with-popia-notice-over-ransomhouse-2022-data-breach/
-https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html
+https://www.globenewswire.com/news-release/2026/12/04/3415361/0/en/lifestance-health-data-breach-investigation-edelson-lechtzin-llp-probes-claims-after-hacking-group-leaks-patient-records.html
+https://www.globenewswire.com/news-release/2026/12/04/3415360/0/en/accenture-data-breach-investigation-edelson-lechtzin-llp-probes-potential-claims-after-inc-ransomware-group-claims-data-theft.html
+https://www.techradar.com/ai-platforms-assistants/amazon-acknowledges-that-ai-toys-for-kids-is-a-dangerous-wild-west-its-introducing-tough-new-safety-checks-and-is-already-pulling-toys-from-its-storefronts
