@@ -1,34 +1,23 @@
 {
   "Phone Lookup": [
-    "https://github.com/Serebryanskiy/ai-caller",
-    "https://github.com/shettyadithyar76-prog/TruthCall",
-    "https://github.com/lordryn/ChaffSplitter"
+    "https://github.com/Onix46/call-bridge"
   ],
   "Number / Device Tracking": [],
   "Parental Control": [],
-  "Background Check": [
-    "https://databreaches.net/2026/12/04/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
-  ],
+  "Background Check": [],
   "People Search": [],
   "Address Lookup": [
-    "https://www.androidauthority.com/google-maps-ask-maps-ai-road-trip-planner-guide-3741364/"
+    "https://www.androidpolice.com/i-built-a-google-maps-review-checker-to-filters-out-the-fake-reviews/"
   ],
   "Image Search": [],
   "Email Lookup": [],
   "Security & Anti-Abuse": [
-    "https://www.cnet.com/tech/services-and-software/doordash-ai-data-breach/",
-    "https://www.techradar.com/pro/security/doordash-confirms-data-breach-following-ai-powered-cyberattack-customers-and-contractor-information-reportedly-hit",
-    "https://www.techradar.com/pro/security/nvidia-reportedly-hit-by-another-data-breach-but-its-bosses-apparently-arent-that-bothered",
-    "https://databreaches.net/2026/12/04/powerschool-breach-puts-subcontractor-security-in-focus/",
-    "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-    "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-    "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/"
+    "https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/"
   ],
-  "OSINT & Open Source Intelligence": [
-    "https://github.com/george4tolik-a11y/nexus-osint",
-    "https://github.com/alexdolbun/cms2026-shaping-tomorrows-markets-osint"
-  ],
+  "OSINT & Open Source Intelligence": [],
   "Number Utilities & International": [],
   "Monitoring / Spy Apps": [],
-  "Uncategorized": []
+  "Uncategorized": [
+    "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
+  ]
 }

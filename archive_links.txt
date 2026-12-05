@@ -6289,3 +6289,7 @@ https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-ris
 https://www.techradar.com/pro/security/doordash-confirms-data-breach-following-ai-powered-cyberattack-customers-and-contractor-information-reportedly-hit
 https://www.techradar.com/pro/security/nvidia-reportedly-hit-by-another-data-breach-but-its-bosses-apparently-arent-that-bothered
 https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
+https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/
+https://github.com/Onix46/call-bridge
+https://www.androidpolice.com/i-built-a-google-maps-review-checker-to-filters-out-the-fake-reviews/
+https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/
