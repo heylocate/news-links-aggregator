@@ -1,11 +1,14 @@
-## Phone Lookup
-https://github.com/Onix46/call-bridge
+## Parental Control
+https://www.engadget.com/2332017/easy-ways-reduce-daily-screen-time/
 
-## Address Lookup
-https://www.androidpolice.com/i-built-a-google-maps-review-checker-to-filters-out-the-fake-reviews/
+## Background Check
+https://thenextweb.com/news/idenfy-black-week-hosting-proxy-sign-ups-someone-elses-id
+
+## People Search
+https://9to5mac.com/2026/12/05/data-brokers-selling-family-details-scammers-incogni/
 
 ## Security & Anti-Abuse
-https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/
+https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/
 
-## Uncategorized
-https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/
+## OSINT & Open Source Intelligence
+https://github.com/amex-32/noctule
