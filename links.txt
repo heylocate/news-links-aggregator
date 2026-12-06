@@ -1,14 +1,15 @@
-## Parental Control
-https://www.engadget.com/2332017/easy-ways-reduce-daily-screen-time/
+## Phone Lookup
+https://github.com/m4roon3d/dwarpal
 
-## Background Check
-https://thenextweb.com/news/idenfy-black-week-hosting-proxy-sign-ups-someone-elses-id
+## Parental Control
+https://www.globenewswire.com/news-release/2026/12/06/3415980/0/en/sodapower-introduces-soda-power-capsules-with-four-botanical-ingredients.html
 
 ## People Search
-https://9to5mac.com/2026/12/05/data-brokers-selling-family-details-scammers-incogni/
+https://securityboulevard.com/2026/12/smart-holiday-shopping-how-to-outsmart-fake-websites-and-gift-card-scams/
 
-## Security & Anti-Abuse
-https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/
+## Address Lookup
+https://www.androidpolice.com/i-changed-5-google-maps-settings-to-stop-sharing-my-name-and-location/
 
 ## OSINT & Open Source Intelligence
-https://github.com/amex-32/noctule
+https://github.com/sazid63/sazid63
+https://github.com/OSINT-Experts-Society/Consensus-OSINT
