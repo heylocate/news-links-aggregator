@@ -1,24 +1,23 @@
 {
   "Phone Lookup": [
-    "https://github.com/m4roon3d/dwarpal"
+    "https://github.com/vineshgowda/fit3-call-bridge"
   ],
   "Number / Device Tracking": [],
-  "Parental Control": [
-    "https://www.globenewswire.com/news-release/2026/12/06/3415980/0/en/sodapower-introduces-soda-power-capsules-with-four-botanical-ingredients.html"
-  ],
+  "Parental Control": [],
   "Background Check": [],
-  "People Search": [
-    "https://securityboulevard.com/2026/12/smart-holiday-shopping-how-to-outsmart-fake-websites-and-gift-card-scams/"
-  ],
+  "People Search": [],
   "Address Lookup": [
-    "https://www.androidpolice.com/i-changed-5-google-maps-settings-to-stop-sharing-my-name-and-location/"
+    "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/"
   ],
   "Image Search": [],
   "Email Lookup": [],
-  "Security & Anti-Abuse": [],
+  "Security & Anti-Abuse": [
+    "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/",
+    "https://thenextweb.com/news/bill-gates-congress-ai-open-letter-100-days"
+  ],
   "OSINT & Open Source Intelligence": [
-    "https://github.com/sazid63/sazid63",
-    "https://github.com/OSINT-Experts-Society/Consensus-OSINT"
+    "https://github.com/MJCruickshank/cheyenne",
+    "https://github.com/gravemyprade/osint-handbook"
   ],
   "Number Utilities & International": [],
   "Monitoring / Spy Apps": [],
