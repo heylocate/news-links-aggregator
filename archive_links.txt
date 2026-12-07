@@ -6310,3 +6310,11 @@ https://github.com/gravemyprade/osint-handbook
 https://github.com/vineshgowda/fit3-call-bridge
 https://thenextweb.com/news/bill-gates-congress-ai-open-letter-100-days
 https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/
+https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/
+https://haveibeenpwned.com/Breach/DoorDash2026
+https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/
+https://therecord.media/reddit-online-safety-uk-fine
+https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees
+https://www.digitaltrends.com/phones/android-dumbphone-beeswax-screen-time/
+https://www.prnewswire.com/news-releases/lagenio-to-unveil-lumi-1-ai-kids-phone-at-ces-2027-advancing-family-safety-technology-302958656.html
+https://www.prnewswire.com/news-releases/lagenio-to-unveil-lumi-1-ai-kids-phone-at-ces-2027-advancing-family-safety-technology-302958661.html

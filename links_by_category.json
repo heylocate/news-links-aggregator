@@ -1,24 +1,24 @@
 {
-  "Phone Lookup": [
-    "https://github.com/vineshgowda/fit3-call-bridge"
-  ],
+  "Phone Lookup": [],
   "Number / Device Tracking": [],
-  "Parental Control": [],
+  "Parental Control": [
+    "https://therecord.media/reddit-online-safety-uk-fine",
+    "https://www.prnewswire.com/news-releases/lagenio-to-unveil-lumi-1-ai-kids-phone-at-ces-2027-advancing-family-safety-technology-302958656.html",
+    "https://www.prnewswire.com/news-releases/lagenio-to-unveil-lumi-1-ai-kids-phone-at-ces-2027-advancing-family-safety-technology-302958661.html",
+    "https://www.digitaltrends.com/phones/android-dumbphone-beeswax-screen-time/"
+  ],
   "Background Check": [],
   "People Search": [],
-  "Address Lookup": [
-    "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/"
-  ],
+  "Address Lookup": [],
   "Image Search": [],
   "Email Lookup": [],
   "Security & Anti-Abuse": [
-    "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/",
-    "https://thenextweb.com/news/bill-gates-congress-ai-open-letter-100-days"
+    "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+    "https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/",
+    "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+    "https://haveibeenpwned.com/Breach/DoorDash2026"
   ],
-  "OSINT & Open Source Intelligence": [
-    "https://github.com/MJCruickshank/cheyenne",
-    "https://github.com/gravemyprade/osint-handbook"
-  ],
+  "OSINT & Open Source Intelligence": [],
   "Number Utilities & International": [],
   "Monitoring / Spy Apps": [],
   "Uncategorized": []
