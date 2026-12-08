@@ -6318,3 +6318,17 @@ https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees
 https://www.digitaltrends.com/phones/android-dumbphone-beeswax-screen-time/
 https://www.prnewswire.com/news-releases/lagenio-to-unveil-lumi-1-ai-kids-phone-at-ces-2027-advancing-family-safety-technology-302958656.html
 https://www.prnewswire.com/news-releases/lagenio-to-unveil-lumi-1-ai-kids-phone-at-ces-2027-advancing-family-safety-technology-302958661.html
+https://databreaches.net/2026/12/07/un-refugee-agency-says-660000-impacted-by-data-breach/
+https://github.com/anndev-org/sms-forwarder
+https://github.com/azharali1616/CallSim
+https://github.com/jpearcy02/yealink-local
+https://github.com/ptincap/osint-search-indexing
+https://github.com/sarahsmithh1038-eng/toollens-android
+https://github.com/sarahsmithh1038-eng/toollens-ios
+https://www.androidcentral.com/apps-software/meta/instagram-teen-accounts-cut-out-recommendations-heres-the-info-parents
+https://www.androidpolice.com/i-switched-from-google-maps-timeline-to-this-self-hosted-app-trade-offs-surprised-me/
+https://www.engadget.com/2336820/reddit-is-expanding-age-verification-and-working-on-parental-controls/
+https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/
+https://www.techradar.com/pro/security/liberty-mutual-investigates-data-breach-after-hackers-claim-to-have-stolen-and-leaked-customer-information
+https://www.tomsguide.com/computing/online-security/doordash-suffers-massive-data-breach-in-ai-powered-cyberattack-273-million-users-exposed
+https://www.xda-developers.com/stopped-using-google-maps-with-default-settings-road-trips-became-breeze/
