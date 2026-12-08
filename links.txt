@@ -1,25 +1,26 @@
 ## Phone Lookup
-https://github.com/azharali1616/CallSim
-https://github.com/anndev-org/sms-forwarder
-https://github.com/jpearcy02/yealink-local
+https://github.com/XperfectTR/openwrt-archer-c5v-phone
+https://www.prnewswire.com/news-releases/us-robocalls-rise-to-more-than-4-2-billion-in-november-according-to-youmail-robocall-index-302960173.html
+
+## Number / Device Tracking
+https://9to5mac.com/2026/12/08/apple-watchs-latest-app-is-designed-for-kids-who-dont-have-an-iphone/
+https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch
 
 ## Parental Control
-https://www.engadget.com/2336820/reddit-is-expanding-age-verification-and-working-on-parental-controls/
-
-## Address Lookup
-https://www.xda-developers.com/stopped-using-google-maps-with-default-settings-road-trips-became-breeze/
-https://www.androidpolice.com/i-switched-from-google-maps-timeline-to-this-self-hosted-app-trade-offs-surprised-me/
+https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html
+https://www.macworld.com/article/3305201/this-mac-app-helps-you-focus-and-manage-your-time-and-its-only-30-for-life.html
 
 ## Security & Anti-Abuse
-https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/
-https://databreaches.net/2026/12/07/un-refugee-agency-says-660000-impacted-by-data-breach/
-https://www.tomsguide.com/computing/online-security/doordash-suffers-massive-data-breach-in-ai-powered-cyberattack-273-million-users-exposed
-https://www.techradar.com/pro/security/liberty-mutual-investigates-data-breach-after-hackers-claim-to-have-stolen-and-leaked-customer-information
+https://www.pcworld.com/article/3308096/doordash-didnt-tell-me-id-been-hacked-someone-else-did.html
+https://databreaches.net/2026/12/08/uk-east-midlands-ambulance-service-investigates-data-breach-following-cybersecurity-incident/
+https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/
+https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202
+https://www.troyhunt.com/weekly-update-533/
 
 ## OSINT & Open Source Intelligence
-https://github.com/sarahsmithh1038-eng/toollens-ios
-https://github.com/sarahsmithh1038-eng/toollens-android
-https://github.com/ptincap/osint-search-indexing
+https://github.com/xLUKIKIx/Osint
+https://github.com/kaifcodec/user-scanner
+https://github.com/letox4/OsintHunter
 
 ## Uncategorized
-https://www.androidcentral.com/apps-software/meta/instagram-teen-accounts-cut-out-recommendations-heres-the-info-parents
+https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/
