@@ -1,36 +1,22 @@
 {
-  "Phone Lookup": [
-    "https://github.com/XperfectTR/openwrt-archer-c5v-phone",
-    "https://www.prnewswire.com/news-releases/us-robocalls-rise-to-more-than-4-2-billion-in-november-according-to-youmail-robocall-index-302960173.html"
+  "Phone Lookup": [],
+  "Number / Device Tracking": [],
+  "Parental Control": [],
+  "Background Check": [
+    "https://www.eff.org/deeplinks/2026/12/keeping-public-dark-theres-award"
   ],
-  "Number / Device Tracking": [
-    "https://9to5mac.com/2026/12/08/apple-watchs-latest-app-is-designed-for-kids-who-dont-have-an-iphone/",
-    "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch"
-  ],
-  "Parental Control": [
-    "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-    "https://www.macworld.com/article/3305201/this-mac-app-helps-you-focus-and-manage-your-time-and-its-only-30-for-life.html"
-  ],
-  "Background Check": [],
   "People Search": [],
-  "Address Lookup": [],
+  "Address Lookup": [
+    "https://www.androidauthority.com/android-auto-maps-black-screen-fix-3744102/"
+  ],
   "Image Search": [],
   "Email Lookup": [],
   "Security & Anti-Abuse": [
-    "https://www.pcworld.com/article/3308096/doordash-didnt-tell-me-id-been-hacked-someone-else-did.html",
-    "https://databreaches.net/2026/12/08/uk-east-midlands-ambulance-service-investigates-data-breach-following-cybersecurity-incident/",
-    "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
-    "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202",
-    "https://www.troyhunt.com/weekly-update-533/"
+    "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+    "https://www.pr.com/press-release/985599"
   ],
-  "OSINT & Open Source Intelligence": [
-    "https://github.com/xLUKIKIx/Osint",
-    "https://github.com/kaifcodec/user-scanner",
-    "https://github.com/letox4/OsintHunter"
-  ],
+  "OSINT & Open Source Intelligence": [],
   "Number Utilities & International": [],
   "Monitoring / Spy Apps": [],
-  "Uncategorized": [
-    "https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/"
-  ]
+  "Uncategorized": []
 }
