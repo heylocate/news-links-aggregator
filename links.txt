@@ -1,15 +1,17 @@
 ## Phone Lookup
-https://github.com/Saiprasath087/Whocaller
+https://github.com/LibertyMrape/branded-calls
 
 ## Parental Control
-https://securityboulevard.com/2026/12/the-k-12-buyers-guide-to-web-filtering-and-classroom-management-software/
-
-## People Search
-https://therecord.media/supreme-court-1988-vppa-online-video-ruling
+https://www.macworld.com/article/3310906/apple-releases-first-major-homeview-update-with-new-apps-features.html
+https://www.computerworld.com/article/4259227/one-hack-away-uk-social-media-ban-raises-id-theft-risk.html
 
 ## Address Lookup
-https://www.androidpolice.com/i-cant-hit-the-road-during-winter-without-enabling-these-underrated-google-maps-features/
-https://appleinsider.com/articles/26/12/09/apple-maps-look-around-expands-to-rest-of-uk
+https://www.androidpolice.com/waze-fixes-the-biggest-problem-with-google-maps-in-android-auto/
 
 ## Security & Anti-Abuse
-https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/
+https://www.techradar.com/pro/security/hargreaves-lansdown-breached-attackers-walk-away-with-sensitive-data
+https://therecord.media/nestle-data-breach-two-groups-claim-hack
+
+## OSINT & Open Source Intelligence
+https://github.com/Dr-Gecko/slop-suite
+https://github.com/Karl2403/osint-term
