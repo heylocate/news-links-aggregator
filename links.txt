@@ -1,17 +1,13 @@
 ## Phone Lookup
-https://github.com/LibertyMrape/branded-calls
-
-## Parental Control
-https://www.macworld.com/article/3310906/apple-releases-first-major-homeview-update-with-new-apps-features.html
-https://www.computerworld.com/article/4259227/one-hack-away-uk-social-media-ban-raises-id-theft-risk.html
+https://github.com/byyan18/somtel-android
 
 ## Address Lookup
-https://www.androidpolice.com/waze-fixes-the-biggest-problem-with-google-maps-in-android-auto/
+https://www.tomsguide.com/computing/mobile-apps/9-google-maps-features-to-survive-holiday-travel-including-one-that-plans-your-whole-trip
 
 ## Security & Anti-Abuse
-https://www.techradar.com/pro/security/hargreaves-lansdown-breached-attackers-walk-away-with-sensitive-data
-https://therecord.media/nestle-data-breach-two-groups-claim-hack
+https://haveibeenpwned.com/Breach/BreachForumsBreachedSt
+https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/
 
 ## OSINT & Open Source Intelligence
-https://github.com/Dr-Gecko/slop-suite
-https://github.com/Karl2403/osint-term
+https://github.com/Deus73/OSINT-Framework-in-Android-APP
+https://github.com/sondt99/gosint
