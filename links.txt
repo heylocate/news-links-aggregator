@@ -1,12 +1,7 @@
-## Phone Lookup
-https://github.com/handijit/devices
-
 ## Address Lookup
-https://www.bgr.com/2339726/how-often-does-google-maps-update/
+https://www.pr.com/press-release/985565
 
 ## Security & Anti-Abuse
-https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/
-https://news.sky.com/story/half-a-million-ryanair-passengers-hit-by-data-breach-13622764
-https://databreaches.net/2026/12/11/kazu-arrested-in-morocco-over-managemyhealth-cyberattack/
-https://databreaches.net/2026/12/11/data-breach-impacts-500k-customers-ryanair/
-https://www.globenewswire.com/news-release/2026/12/11/3420274/0/en/consilio-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-health-information-is-exposed.html
+https://securityboulevard.com/2026/12/saturday-security-avant-data-breach-nearly-11-million-people-affected/
+https://haveibeenpwned.com/Breach/Fnatic
+https://www.digitaltrends.com/computing/samsung-cyberattack-data-breach/
