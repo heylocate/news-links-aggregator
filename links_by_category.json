@@ -4,15 +4,11 @@
   "Parental Control": [],
   "Background Check": [],
   "People Search": [],
-  "Address Lookup": [
-    "https://www.pr.com/press-release/985565"
-  ],
+  "Address Lookup": [],
   "Image Search": [],
   "Email Lookup": [],
   "Security & Anti-Abuse": [
-    "https://securityboulevard.com/2026/12/saturday-security-avant-data-breach-nearly-11-million-people-affected/",
-    "https://haveibeenpwned.com/Breach/Fnatic",
-    "https://www.digitaltrends.com/computing/samsung-cyberattack-data-breach/"
+    "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/"
   ],
   "OSINT & Open Source Intelligence": [],
   "Number Utilities & International": [],

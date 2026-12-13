@@ -1,7 +1,2 @@
-## Address Lookup
-https://www.pr.com/press-release/985565
-
 ## Security & Anti-Abuse
-https://securityboulevard.com/2026/12/saturday-security-avant-data-breach-nearly-11-million-people-affected/
-https://haveibeenpwned.com/Breach/Fnatic
-https://www.digitaltrends.com/computing/samsung-cyberattack-data-breach/
+https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/
