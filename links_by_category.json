@@ -1,16 +1,20 @@
 {
-  "Phone Lookup": [],
+  "Phone Lookup": [
+    "https://github.com/dilshu/cardrive-mate"
+  ],
   "Number / Device Tracking": [],
   "Parental Control": [],
   "Background Check": [],
   "People Search": [],
-  "Address Lookup": [],
+  "Address Lookup": [
+    "https://www.androidpolice.com/vela-maps-google-alternative/"
+  ],
   "Image Search": [],
   "Email Lookup": [],
-  "Security & Anti-Abuse": [
-    "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/"
+  "Security & Anti-Abuse": [],
+  "OSINT & Open Source Intelligence": [
+    "https://github.com/MUXHACK/IPHUNTER-"
   ],
-  "OSINT & Open Source Intelligence": [],
   "Number Utilities & International": [],
   "Monitoring / Spy Apps": [],
   "Uncategorized": []

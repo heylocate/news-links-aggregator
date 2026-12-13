@@ -1,2 +1,8 @@
-## Security & Anti-Abuse
-https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/
+## Phone Lookup
+https://github.com/dilshu/cardrive-mate
+
+## Address Lookup
+https://www.androidpolice.com/vela-maps-google-alternative/
+
+## OSINT & Open Source Intelligence
+https://github.com/MUXHACK/IPHUNTER-
