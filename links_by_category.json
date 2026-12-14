@@ -1,20 +1,26 @@
 {
   "Phone Lookup": [
-    "https://github.com/dilshu/cardrive-mate"
+    "https://www.androidauthority.com/android-18-block-calls-area-code-prefix-apk-teardown-3745886/",
+    "https://github.com/googlesky/CVE-2026-151154"
   ],
   "Number / Device Tracking": [],
-  "Parental Control": [],
+  "Parental Control": [
+    "https://news.samsung.com/global/interview-making-tv-viewing-more-inclusive-for-everyone-how-sensory-friendly-mode-is-transforming-the-viewing-experience",
+    "https://appleinsider.com/articles/26/12/13/sunday-reboot-dont-be-the-parent-battered-by-in-app-purchases"
+  ],
   "Background Check": [],
   "People Search": [],
-  "Address Lookup": [
-    "https://www.androidpolice.com/vela-maps-google-alternative/"
-  ],
+  "Address Lookup": [],
   "Image Search": [],
   "Email Lookup": [],
-  "Security & Anti-Abuse": [],
-  "OSINT & Open Source Intelligence": [
-    "https://github.com/MUXHACK/IPHUNTER-"
+  "Security & Anti-Abuse": [
+    "https://www.globenewswire.com/news-release/2026/12/14/3420401/0/en/volt-information-sciences-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-names-and-social-security-numbers-are-exposed.html",
+    "https://www.prnewswire.com/news-releases/24-hour-home-care-data-breach-investigation-edelson-lechtzin-llp-probes-potential-claims-after-hacker-group-claims-theft-of-46-6-gb-from-california-in-home-care-provider-302966190.html",
+    "https://www.globenewswire.com/news-release/2026/12/14/3420397/0/en/workforce-business-services-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-customer-data-is-exposed.html",
+    "https://www.globenewswire.com/news-release/2026/12/14/3420395/0/en/onbe-inc-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-customer-data-is-exposed.html",
+    "https://www.globenewswire.com/news-release/2026/12/14/3420394/0/en/mutual-of-omaha-insurance-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-customer-data-is-exposed.html"
   ],
+  "OSINT & Open Source Intelligence": [],
   "Number Utilities & International": [],
   "Monitoring / Spy Apps": [],
   "Uncategorized": []
