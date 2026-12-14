@@ -6416,3 +6416,15 @@ https://www.globenewswire.com/news-release/2026/12/14/3420395/0/en/onbe-inc-data
 https://www.globenewswire.com/news-release/2026/12/14/3420397/0/en/workforce-business-services-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-customer-data-is-exposed.html
 https://www.globenewswire.com/news-release/2026/12/14/3420401/0/en/volt-information-sciences-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-names-and-social-security-numbers-are-exposed.html
 https://www.prnewswire.com/news-releases/24-hour-home-care-data-breach-investigation-edelson-lechtzin-llp-probes-potential-claims-after-hacker-group-claims-theft-of-46-6-gb-from-california-in-home-care-provider-302966190.html
+http://www.businesswire.com/news/home/20261214265443/en/BT-Blocks-Nearly-50x-More-Scam-Calls-with-Hiya-Protecting-Customers-Across-the-UK/?feedref=JjAwJuNHiystnCoBq_hl-cgirDCILqEKr_G6FnCB4juIlGA7NBCjGPFNaaihzP-l7dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkS8kO5_1Q98wBQ99OUsd6C6Q%3D%3D
+https://9to5google.com/2026/12/14/android-find-hub-wallet-statik-smartcard-incognito-tracker/
+https://databreaches.net/2026/12/14/avant-breach-exposes-identity-data-on-nearly-11-million-people/
+https://github.com/lubineitor/SpecterOS
+https://github.com/tigranmatevosian-a11y/TELE-OSINT
+https://www.androidauthority.com/google-messages-safety-check-first-look-3746316/
+https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/
+https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/
+https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/
+https://www.techradar.com/pro/security/data-intrusion-network-phishing-comcast-business
+https://www.techradar.com/pro/security/ryanair-reveals-data-breach-at-payment-provider-may-have-affected-500-000-customers
+https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/
