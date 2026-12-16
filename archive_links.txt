@@ -6430,3 +6430,16 @@ https://www.techradar.com/pro/security/ryanair-reveals-data-breach-at-payment-pr
 https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/
 https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/
 https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/
+https://appleinsider.com/articles/26/12/15/icloud-bundle-with-apple-tv-music-arcade-expands-to-seven-more-countries
+https://appleinsider.com/articles/26/12/15/new-in-ios-274-beta-1-safari-image-search-siri-ai-expressive-voice-options
+https://databreaches.net/2026/12/15/insurance-giants-metlife-and-mutual-of-omaha-reveal-breaches/
+https://github.com/gheitmann/CallerId
+https://gizmodo.com/ai-startup-claims-hundreds-of-scientific-papers-used-random-number-generators-to-produce-data-including-one-from-a-nobel-prize-winner-2000853018
+https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/
+https://www.androidheadlines.com/2026/12/lost-phone-heres-who-to-call-before-your-money-disappears-with-it.html
+https://www.macworld.com/article/3314109/first-ios-27-4-beta-arrives-with-new-features-and-tweaks.html
+https://www.pr.com/press-release/986964
+https://www.qustodio.com/en/blog/smart-alerts-ios/
+https://www.techradar.com/pro/security/barnes-and-noble-confirms-data-breach-us-bookseller-giant-says-customer-info-was-exposed
+https://www.techradar.com/pro/t-create-expert-p34f-portable-ssd-review
+https://www.troyhunt.com/weekly-update-534/

@@ -1,3 +1,26 @@
+## Phone Lookup
+https://github.com/gheitmann/CallerId
+
+## Number / Device Tracking
+https://www.techradar.com/pro/t-create-expert-p34f-portable-ssd-review
+https://www.androidheadlines.com/2026/12/lost-phone-heres-who-to-call-before-your-money-disappears-with-it.html
+
+## Parental Control
+https://appleinsider.com/articles/26/12/15/icloud-bundle-with-apple-tv-music-arcade-expands-to-seven-more-countries
+https://www.qustodio.com/en/blog/smart-alerts-ios/
+
+## Background Check
+https://www.pr.com/press-release/986964
+
+## Image Search
+https://www.macworld.com/article/3314109/first-ios-27-4-beta-arrives-with-new-features-and-tweaks.html
+https://appleinsider.com/articles/26/12/15/new-in-ios-274-beta-1-safari-image-search-siri-ai-expressive-voice-options
+
 ## Security & Anti-Abuse
-https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/
-https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/
+https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/
+https://www.techradar.com/pro/security/barnes-and-noble-confirms-data-breach-us-bookseller-giant-says-customer-info-was-exposed
+https://databreaches.net/2026/12/15/insurance-giants-metlife-and-mutual-of-omaha-reveal-breaches/
+https://www.troyhunt.com/weekly-update-534/
+
+## Number Utilities & International
+https://gizmodo.com/ai-startup-claims-hundreds-of-scientific-papers-used-random-number-generators-to-produce-data-including-one-from-a-nobel-prize-winner-2000853018
