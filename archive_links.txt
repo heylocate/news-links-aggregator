@@ -6443,3 +6443,5 @@ https://www.qustodio.com/en/blog/smart-alerts-ios/
 https://www.techradar.com/pro/security/barnes-and-noble-confirms-data-breach-us-bookseller-giant-says-customer-info-was-exposed
 https://www.techradar.com/pro/t-create-expert-p34f-portable-ssd-review
 https://www.troyhunt.com/weekly-update-534/
+https://appleinsider.com/articles/26/12/16/the-subscription-economy-is-taxing-us-all-and-theres-no-way-to-opt-out
+https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/
