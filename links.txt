@@ -1,17 +1,16 @@
 ## Phone Lookup
-https://github.com/ziuro/ZiConnect
-
-## Image Search
-https://www.androidheadlines.com/2026/12/ios-27-4-beta-1-features-safari-image-search.html
-https://www.techradar.com/phones/ios/ios-27-4-beta-teases-image-search-in-safari-a-search-or-ask-field-in-the-app-store-and-apple-music-and-more-new-features
-https://9to5mac.com/2026/12/15/ios-27-4-adds-new-image-search-feature-to-safari/
+https://github.com/Rahanesh/FinderMob
 
 ## Security & Anti-Abuse
-https://databreaches.net/2026/12/16/jpn-outgoing-park24-chief-apologizes-for-times-car-data-breach/
-https://databreaches.net/2026/12/16/uk-the-range-homebase-and-wilko-warn-customer-data-breached-in-cyber-attack/
-https://databreaches.net/2026/12/16/hong-kong-proposes-48-hour-mandatory-data-breach-reporting-fines-up-to-8m/
-https://www.techradar.com/pro/security/sainsburys-becomes-latest-top-supermarket-hit-by-data-breach-but-your-christmas-food-delivery-should-be-safe
+https://www.computerworld.com/article/4261810/chatgpts-new-skydive-computer-control-agent-raises-cost-and-privacy-concerns.html
 
 ## OSINT & Open Source Intelligence
-https://github.com/o-sec/OctoSINT
-https://github.com/Arcogm/trace-osint-ledger
+https://github.com/ai-anant/osint-deck
+https://github.com/eemreus/Multi-Agent-ve-GraphRAG-Tabanl-Otonom-Finansal-stihbarat-Platformu
+https://github.com/jslaw42/vante
+
+## Number Utilities & International
+https://www.geekwire.com/2026/research-from-uw-nobel-laureate-david-baker-among-publications-flagged-by-ai-for-errors/
+
+## Uncategorized
+https://www.androidcentral.com/apps-software/meta/meta-rolls-out-a-new-teen-standard-with-scroll-break-ahead-of-a-timely-school-mode
