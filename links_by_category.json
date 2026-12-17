@@ -1,27 +1,27 @@
 {
   "Phone Lookup": [
-    "https://github.com/Rahanesh/FinderMob"
+    "https://github.com/mrsmithcons-tech/ringora"
   ],
-  "Number / Device Tracking": [],
+  "Number / Device Tracking": [
+    "https://www.macworld.com/article/3311728/an-airtag-wont-fit-your-wallet-but-this-23-99-tracker-card-will.html"
+  ],
   "Parental Control": [],
-  "Background Check": [],
+  "Background Check": [
+    "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk",
+    "https://seclists.org/fulldisclosure/2026/Dec/39"
+  ],
   "People Search": [],
   "Address Lookup": [],
   "Image Search": [],
   "Email Lookup": [],
   "Security & Anti-Abuse": [
-    "https://www.computerworld.com/article/4261810/chatgpts-new-skydive-computer-control-agent-raises-cost-and-privacy-concerns.html"
+    "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
   ],
   "OSINT & Open Source Intelligence": [
-    "https://github.com/ai-anant/osint-deck",
-    "https://github.com/eemreus/Multi-Agent-ve-GraphRAG-Tabanl-Otonom-Finansal-stihbarat-Platformu",
-    "https://github.com/jslaw42/vante"
+    "https://github.com/tdryjard/claude-pentest-sandbox",
+    "https://github.com/dickyyy-pixels/mini-research-osint-V1"
   ],
-  "Number Utilities & International": [
-    "https://www.geekwire.com/2026/research-from-uw-nobel-laureate-david-baker-among-publications-flagged-by-ai-for-errors/"
-  ],
+  "Number Utilities & International": [],
   "Monitoring / Spy Apps": [],
-  "Uncategorized": [
-    "https://www.androidcentral.com/apps-software/meta/meta-rolls-out-a-new-teen-standard-with-scroll-break-ahead-of-a-timely-school-mode"
-  ]
+  "Uncategorized": []
 }
