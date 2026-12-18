@@ -1,9 +1,16 @@
-## People Search
-https://www.androidpolice.com/google-is-ending-unrestricted-anonymous-search-after-decades/
+## Phone Lookup
+https://github.com/OsamaAlkam/OsamaCallerID
+
+## Background Check
+https://www.techradar.com/pro/security/booking-com-says-third-party-data-breach-could-have-led-to-some-customer-details-being-breached-including-id-details
+https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk
+
+## Address Lookup
+https://www.xda-developers.com/osmand-android-auto-google-maps-routing/
 
 ## Security & Anti-Abuse
-https://www.phonearena.com/news/at-t-data-breach-settlement-will-pay-59-million-to-43-states_id185655
-https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall
-
-## OSINT & Open Source Intelligence
-https://github.com/ravxorsec/NYX4R4
+https://thenextweb.com/news/renfe-data-breach-passwords-mas-renfe-december
+https://www.androidheadlines.com/2026/12/att-59-million-data-breach-settlement-states.html
+https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions
+https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/
+https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/
