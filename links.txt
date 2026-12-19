@@ -1,2 +1,10 @@
 ## Phone Lookup
-https://github.com/ngquangdat/call-directory-block-sample
+https://github.com/devjulkarnine/callerface
+
+## Security & Anti-Abuse
+https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/
+https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/
+https://databreaches.net/2026/12/19/ai-attack-tools-are-making-margin-calls-on-tech-debt/
+
+## OSINT & Open Source Intelligence
+https://github.com/lucasrrferr/radar-osint-brasil
