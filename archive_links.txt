@@ -6491,3 +6491,4 @@ https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-
 https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/
 https://www.techradar.com/pro/security/booking-com-says-third-party-data-breach-could-have-led-to-some-customer-details-being-breached-including-id-details
 https://www.xda-developers.com/osmand-android-auto-google-maps-routing/
+https://github.com/ngquangdat/call-directory-block-sample
