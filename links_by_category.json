@@ -1,21 +1,28 @@
 {
   "Phone Lookup": [
-    "https://github.com/devjulkarnine/callerface"
+    "https://github.com/mmdmamdyan-coder/NeshanCall",
+    "https://github.com/mustafasahin0/RingBar",
+    "https://github.com/fabiolr/elevenlabs-twilio-caller"
   ],
   "Number / Device Tracking": [],
-  "Parental Control": [],
+  "Parental Control": [
+    "https://www.tomsguide.com/wellness/i-broke-my-phone-addiction-without-moving-to-the-woods-thanks-to-these-screen-free-devices-here-are-the-gadgets-i-used-to-stop-doomscrolling-including-the-brick-oura-ring-and-hatch-sleep-clock"
+  ],
   "Background Check": [],
   "People Search": [],
-  "Address Lookup": [],
+  "Address Lookup": [
+    "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
+    "https://www.engadget.com/2345287/how-to-measure-yard-with-google-maps/"
+  ],
   "Image Search": [],
   "Email Lookup": [],
   "Security & Anti-Abuse": [
-    "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
-    "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/",
-    "https://databreaches.net/2026/12/19/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+    "https://haveibeenpwned.com/Breach/Nestle",
+    "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/"
   ],
   "OSINT & Open Source Intelligence": [
-    "https://github.com/lucasrrferr/radar-osint-brasil"
+    "https://github.com/ctkqiang/HongLing",
+    "https://github.com/seraphine-lore/seraphine-lore.github.io"
   ],
   "Number Utilities & International": [],
   "Monitoring / Spy Apps": [],
