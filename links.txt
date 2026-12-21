@@ -1,5 +1,17 @@
-## OSINT & Open Source Intelligence
-https://github.com/iyesska/Unforgotten
+## Phone Lookup
+https://github.com/huangkunbot/SimCradle
+https://github.com/praveenAppuss/calleriq
+https://github.com/lakshaykumar-dev/n160-connect
+https://github.com/Rajasekar-Git/opencaller
+https://www.phonearena.com/news/t-mobile-verizon-and-at-t-may-soon-have-to-take-over-the-task-of-blocking-spam-calls-for-you_id185680
 
-## Monitoring / Spy Apps
-https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act
+## Address Lookup
+https://www.androidpolice.com/ask-maps-two-week-itinerary/
+
+## Security & Anti-Abuse
+https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/
+https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/
+https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/
+
+## OSINT & Open Source Intelligence
+https://github.com/ferlosec/geosint
