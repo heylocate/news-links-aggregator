@@ -1,28 +1,29 @@
 {
   "Phone Lookup": [
-    "https://github.com/huangkunbot/SimCradle",
-    "https://github.com/praveenAppuss/calleriq",
-    "https://github.com/lakshaykumar-dev/n160-connect",
-    "https://github.com/Rajasekar-Git/opencaller",
-    "https://www.phonearena.com/news/t-mobile-verizon-and-at-t-may-soon-have-to-take-over-the-task-of-blocking-spam-calls-for-you_id185680"
+    "https://blog.hiya.com/bt-and-hiya-block-nearly-50x-more-scam-calls-in-the-uk",
+    "https://github.com/gheitmann/AsteriskCallerID"
   ],
   "Number / Device Tracking": [],
   "Parental Control": [],
-  "Background Check": [],
+  "Background Check": [
+    "https://www.techradar.com/pro/security/they-put-apple-on-the-cve-and-give-me-no-credits-researcher-says-apple-took-credit-for-two-iphone-flaws-he-reported",
+    "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
+  ],
   "People Search": [],
   "Address Lookup": [
-    "https://www.androidpolice.com/ask-maps-two-week-itinerary/"
+    "https://www.howtogeek.com/tested-3-open-source-alternatives-to-google-maps-one-worth-keeping/"
   ],
   "Image Search": [],
   "Email Lookup": [],
   "Security & Anti-Abuse": [
-    "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-    "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
-    "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/"
+    "https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/",
+    "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+    "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+    "https://therecord.media/eurostar-cyberattack-europe-trains",
+    "https://databreaches.net/2026/12/21/attorney-general-james-secures-59-million-from-att-for-failing-to-protect-customers-from-two-major-data-breaches/",
+    "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895"
   ],
-  "OSINT & Open Source Intelligence": [
-    "https://github.com/ferlosec/geosint"
-  ],
+  "OSINT & Open Source Intelligence": [],
   "Number Utilities & International": [],
   "Monitoring / Spy Apps": [],
   "Uncategorized": []
