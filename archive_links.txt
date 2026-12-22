@@ -6530,3 +6530,11 @@ https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-
 https://www.techradar.com/pro/security/they-put-apple-on-the-cve-and-give-me-no-credits-researcher-says-apple-took-credit-for-two-iphone-flaws-he-reported
 https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895
 https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix
+https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/
+https://github.com/jibonji0000-dotcom/CallGuard
+https://github.com/jibonji0000-dotcom/CallGuard-BD
+https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/
+https://www.techradar.com/pro/security/eurostar-confirms-pre-christmas-data-breach-admits-some-passenger-data-stolen
+https://www.techspot.com/news/115053-seattle-using-google-ai-find-fix-badly-timed.html
+https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
+https://www.xda-developers.com/i-gave-claude-access-to-my-phones-screen-time-data-and-it-picked-up-on-habits-i-didnt-know-i-had/

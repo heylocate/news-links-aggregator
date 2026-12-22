@@ -1,30 +1,28 @@
 {
   "Phone Lookup": [
-    "https://blog.hiya.com/bt-and-hiya-block-nearly-50x-more-scam-calls-in-the-uk",
-    "https://github.com/gheitmann/AsteriskCallerID"
+    "https://github.com/jibonji0000-dotcom/CallGuard-BD",
+    "https://github.com/jibonji0000-dotcom/CallGuard"
   ],
   "Number / Device Tracking": [],
-  "Parental Control": [],
-  "Background Check": [
-    "https://www.techradar.com/pro/security/they-put-apple-on-the-cve-and-give-me-no-credits-researcher-says-apple-took-credit-for-two-iphone-flaws-he-reported",
-    "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
+  "Parental Control": [
+    "https://www.xda-developers.com/i-gave-claude-access-to-my-phones-screen-time-data-and-it-picked-up-on-habits-i-didnt-know-i-had/"
   ],
+  "Background Check": [],
   "People Search": [],
   "Address Lookup": [
-    "https://www.howtogeek.com/tested-3-open-source-alternatives-to-google-maps-one-worth-keeping/"
+    "https://www.techspot.com/news/115053-seattle-using-google-ai-find-fix-badly-timed.html"
   ],
   "Image Search": [],
   "Email Lookup": [],
   "Security & Anti-Abuse": [
-    "https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/",
-    "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-    "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-    "https://therecord.media/eurostar-cyberattack-europe-trains",
-    "https://databreaches.net/2026/12/21/attorney-general-james-secures-59-million-from-att-for-failing-to-protect-customers-from-two-major-data-breaches/",
-    "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895"
+    "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/",
+    "https://www.techradar.com/pro/security/eurostar-confirms-pre-christmas-data-breach-admits-some-passenger-data-stolen",
+    "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/"
   ],
   "OSINT & Open Source Intelligence": [],
   "Number Utilities & International": [],
-  "Monitoring / Spy Apps": [],
+  "Monitoring / Spy Apps": [
+    "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+  ],
   "Uncategorized": []
 }
