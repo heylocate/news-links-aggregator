@@ -1,26 +1,30 @@
 {
   "Phone Lookup": [
-    "https://github.com/jsabo/teleport-sre-agents-k8s",
-    "https://www.phonearena.com/news/at-t-verizon-and-t-mobile-must-now-offer-you-this-crucial-benefit-free-but-it-is-off-by-default_id185716"
+    "https://blog.hiya.com/hiya-and-orange-help-bring-branded-call-to-over-half-of-french-subscribers-1",
+    "https://github.com/accardmi23322/xpr-bluetooth-remote"
   ],
-  "Number / Device Tracking": [],
-  "Parental Control": [
-    "https://newsroom.ee.co.uk/ee-research-reveals-more-than-four-million-children-expected-to-face-serious-online-harms-or--privacy-risks-within-weeks-of-receiving-a-new-device-this-christmas/"
+  "Number / Device Tracking": [
+    "https://www.androidpolice.com/stay-put-charging-anti-theft-alarm/"
   ],
+  "Parental Control": [],
   "Background Check": [],
-  "People Search": [],
-  "Address Lookup": [],
+  "People Search": [
+    "https://themarkup.org/privacy/2026/12/17/dozens-of-data-brokers-broke-californias-privacy-law"
+  ],
+  "Address Lookup": [
+    "https://www.pcworld.com/article/3316373/tired-of-personalized-google-ads-heres-how-to-turn-them-off.html"
+  ],
   "Image Search": [],
   "Email Lookup": [],
   "Security & Anti-Abuse": [
-    "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-    "https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/"
+    "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
+    "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+    "https://securityboulevard.com/2026/12/the-outages-of-2026-11-failures-in-the-providers-words/",
+    "https://www.techradar.com/pro/security/guitar-center-black-friday-data-breach-sees-more-than-4-3-million-customers-have-info-stolen",
+    "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/"
   ],
   "OSINT & Open Source Intelligence": [
-    "https://github.com/laitoxx/Laitoxx-Multi-Tool",
-    "https://github.com/STINDERR/osint-board",
-    "https://github.com/chanchaldas71/global-cyber-security-osint",
-    "https://github.com/ApOTaG/ApODeaD-Osint"
+    "https://github.com/susayoh/PersonTrace"
   ],
   "Number Utilities & International": [],
   "Monitoring / Spy Apps": [],
