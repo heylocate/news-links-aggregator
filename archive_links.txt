@@ -6553,3 +6553,12 @@ https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-br
 https://www.techradar.com/pro/security/major-data-breach-at-sugarbabies-dating-website-exposes-2-2-million-records-leak-mainly-reveals-photos-and-video-files
 https://www.techradar.com/pro/security/nestle-data-breach-hits-user-accounts-over-1-million-apparently-have-information-leaked
 https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit
+https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/
+https://github.com/ApOTaG/ApODeaD-Osint
+https://github.com/STINDERR/osint-board
+https://github.com/chanchaldas71/global-cyber-security-osint
+https://github.com/jsabo/teleport-sre-agents-k8s
+https://github.com/laitoxx/Laitoxx-Multi-Tool
+https://newsroom.ee.co.uk/ee-research-reveals-more-than-four-million-children-expected-to-face-serious-online-harms-or--privacy-risks-within-weeks-of-receiving-a-new-device-this-christmas/
+https://www.phonearena.com/news/at-t-verizon-and-t-mobile-must-now-offer-you-this-crucial-benefit-free-but-it-is-off-by-default_id185716
+https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/
