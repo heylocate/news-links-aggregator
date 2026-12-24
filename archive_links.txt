@@ -6577,3 +6577,9 @@ https://github.com/guim31/gladys-gsm-modem
 https://securityboulevard.com/2026/12/breach-of-confidence-21-december-2026/
 https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark
 https://www.techradar.com/pro/security/1password-drops-linux-computers-following-data-breach-caused-by-fake-job-interview-after-discovering-they-dont-have-the-necessary-security-tools
+https://9to5google.com/2026/12/24/pebble-smartwatch-major-update/
+https://databreaches.net/2026/12/24/melbourne-dental-clinic-patients-warned-after-two-former-staff-steal-private-data/
+https://github.com/mucit1264/osint-studio
+https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/
+https://www.androidpolice.com/claude-made-cluttered-android-home-screen-brand-new/
+https://www.techradar.com/pro/security/ikea-confirms-some-customer-details-exposed-following-data-breach-at-third-party-provider
