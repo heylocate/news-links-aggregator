@@ -1,14 +1,2 @@
 ## Phone Lookup
-https://github.com/choicenew/yourcallyourrule
-https://github.com/nandithburla/bus-support-voice-agent
-https://github.com/Vishal-Maharathy/WatchBridge
-
-## Address Lookup
-https://www.xda-developers.com/planning-trips-like-a-travel-agent-using-google-maps/
-https://www.androidpolice.com/switched-google-maps-pc-found-features-phone-app-hides/
-
-## Security & Anti-Abuse
-https://www.prnewswire.com/news-releases/compass-housing-alliance-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-social-security-numbers-financial-account-information-and-medical-records-are-exposed-302974916.html
-
-## OSINT & Open Source Intelligence
-https://github.com/Hawk8724/cybersec-telegram-agent
+https://github.com/popy2k14/caller-id-android-tv
