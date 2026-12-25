@@ -1,13 +1,14 @@
-## Number / Device Tracking
-https://9to5google.com/2026/12/24/pebble-smartwatch-major-update/
+## Phone Lookup
+https://github.com/choicenew/yourcallyourrule
+https://github.com/nandithburla/bus-support-voice-agent
+https://github.com/Vishal-Maharathy/WatchBridge
 
-## Parental Control
-https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/
-https://www.androidpolice.com/claude-made-cluttered-android-home-screen-brand-new/
+## Address Lookup
+https://www.xda-developers.com/planning-trips-like-a-travel-agent-using-google-maps/
+https://www.androidpolice.com/switched-google-maps-pc-found-features-phone-app-hides/
 
 ## Security & Anti-Abuse
-https://databreaches.net/2026/12/24/melbourne-dental-clinic-patients-warned-after-two-former-staff-steal-private-data/
-https://www.techradar.com/pro/security/ikea-confirms-some-customer-details-exposed-following-data-breach-at-third-party-provider
+https://www.prnewswire.com/news-releases/compass-housing-alliance-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-social-security-numbers-financial-account-information-and-medical-records-are-exposed-302974916.html
 
 ## OSINT & Open Source Intelligence
-https://github.com/mucit1264/osint-studio
+https://github.com/Hawk8724/cybersec-telegram-agent
