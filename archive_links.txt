@@ -6591,3 +6591,7 @@ https://www.androidpolice.com/switched-google-maps-pc-found-features-phone-app-h
 https://www.prnewswire.com/news-releases/compass-housing-alliance-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-social-security-numbers-financial-account-information-and-medical-records-are-exposed-302974916.html
 https://www.xda-developers.com/planning-trips-like-a-travel-agent-using-google-maps/
 https://github.com/popy2k14/caller-id-android-tv
+https://github.com/Anamol-yadav7061/Sentool
+https://github.com/planmarks/incognito-digital-footprint-evaluation-tool
+https://github.com/samiul-zovara/zovara-anti-theft-guard
+https://securityboulevard.com/2026/12/pci-dss-asv-scans-vs-penetration-testing-what-does-your-security-program-actually-need/

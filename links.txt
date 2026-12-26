@@ -1,2 +1,9 @@
-## Phone Lookup
-https://github.com/popy2k14/caller-id-android-tv
+## Number / Device Tracking
+https://github.com/samiul-zovara/zovara-anti-theft-guard
+
+## Security & Anti-Abuse
+https://securityboulevard.com/2026/12/pci-dss-asv-scans-vs-penetration-testing-what-does-your-security-program-actually-need/
+
+## OSINT & Open Source Intelligence
+https://github.com/Anamol-yadav7061/Sentool
+https://github.com/planmarks/incognito-digital-footprint-evaluation-tool
