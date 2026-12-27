@@ -1,17 +1,14 @@
+## Phone Lookup
+https://www.techradar.com/vpn/vpn-services/from-budget-vpn-to-quantum-ready-security-suite-how-surfsharks-dausos-protocol-kpmg-audit-and-a-laliga-showdown-redefined-the-brand-in-2026
+https://github.com/hamza-app-builds/kashif-shield
+https://github.com/kolspeak/kolspeak-mcp
+
+## Number / Device Tracking
+https://www.phonearena.com/news/pebble-watches-get-watch-face-plugins-and-a-big-battery-boost_id185806
+
 ## Parental Control
-https://www.engadget.com/2352676/how-brick-help-stop-from-droomscrolling/
-
-## People Search
-https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy
-
-## Address Lookup
-https://www.howtogeek.com/apple-maps-links-open-google-maps/
-
-## Security & Anti-Abuse
-https://thenextweb.com/news/rogers-data-breach-internet-tv-customers-canada
-https://thenextweb.com/news/iberia-data-breach-lost-luggage-system
-https://hackernoon.com/when-product-reviews-become-a-cyber-risk-kathmandu-and-rip-curl-data-breach?source=rss
+https://www.cnet.com/health/brick-did-what-screen-time-app-failed-do/
 
 ## OSINT & Open Source Intelligence
-https://github.com/zero-abstraction/edith-os
-https://github.com/areeebs/kryptik
+https://github.com/pbvimukthi/OSINT-L
+https://github.com/supreethbk/Cybersecurity-MiniProject
