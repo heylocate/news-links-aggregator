@@ -6614,3 +6614,11 @@ https://github.com/mehebubhasanshimul/shadow-osint-app
 https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/
 https://www.androidpolice.com/samsungs-lock-screen-protection-beats-googles-new-pixel-version/
 https://www.bgr.com/2350080/caller-id-app-alternatives-to-truecaller/
+https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/
+https://github.com/Amrit-PTU/CallStrip
+https://github.com/pedrodeivid/GhostScope
+https://github.com/sally-660/dork-forge
+https://hackernoon.com/we-stress-test-banks-why-dont-we-stress-test-online-child-safety?source=rss
+https://www.howtogeek.com/foss-app-is-google-maps-frontend-that-needs-no-login-or-play-services/
+https://www.macworld.com/article/3319943/5-expert-tips-all-new-mac-users-need-to-know.html
+https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/
