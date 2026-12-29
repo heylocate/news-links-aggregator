@@ -1,22 +1,20 @@
 {
-  "Phone Lookup": [
-    "https://github.com/ubden/ubiPos"
-  ],
+  "Phone Lookup": [],
   "Number / Device Tracking": [],
   "Parental Control": [],
   "Background Check": [],
   "People Search": [],
-  "Address Lookup": [
-    "https://www.androidpolice.com/used-google-maps-without-internet-connection-for-week/"
-  ],
+  "Address Lookup": [],
   "Image Search": [],
   "Email Lookup": [],
   "Security & Anti-Abuse": [
-    "https://www.techradar.com/pro/security/rogers-tv-and-internet-customers-affected-by-major-data-breach",
-    "https://haveibeenpwned.com/Breach/LeakedCx",
-    "https://haveibeenpwned.com/Breach/MR"
+    "https://databreaches.net/2026/12/29/hk-matilda-hospital-hit-by-data-breach-investigation-under-way/",
+    "https://databreaches.net/2026/12/29/action-for-aids-singapore-warns-of-data-breach-test-results-sexual-history-offered-for-sale-online/",
+    "https://securityboulevard.com/2026/12/who-got-hacked-in-2026-the-years-biggest-cyberattacks/"
   ],
-  "OSINT & Open Source Intelligence": [],
+  "OSINT & Open Source Intelligence": [
+    "https://github.com/Moonlit-Cipher/Moonlit-Cipher"
+  ],
   "Number Utilities & International": [],
   "Monitoring / Spy Apps": [],
   "Uncategorized": []
