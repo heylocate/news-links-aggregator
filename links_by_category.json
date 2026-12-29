@@ -1,27 +1,22 @@
 {
   "Phone Lookup": [
-    "https://github.com/Amrit-PTU/CallStrip"
+    "https://github.com/ubden/ubiPos"
   ],
   "Number / Device Tracking": [],
-  "Parental Control": [
-    "https://www.macworld.com/article/3319943/5-expert-tips-all-new-mac-users-need-to-know.html",
-    "https://hackernoon.com/we-stress-test-banks-why-dont-we-stress-test-online-child-safety?source=rss"
-  ],
+  "Parental Control": [],
   "Background Check": [],
   "People Search": [],
   "Address Lookup": [
-    "https://www.howtogeek.com/foss-app-is-google-maps-frontend-that-needs-no-login-or-play-services/"
+    "https://www.androidpolice.com/used-google-maps-without-internet-connection-for-week/"
   ],
   "Image Search": [],
   "Email Lookup": [],
   "Security & Anti-Abuse": [
-    "https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/",
-    "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+    "https://www.techradar.com/pro/security/rogers-tv-and-internet-customers-affected-by-major-data-breach",
+    "https://haveibeenpwned.com/Breach/LeakedCx",
+    "https://haveibeenpwned.com/Breach/MR"
   ],
-  "OSINT & Open Source Intelligence": [
-    "https://github.com/sally-660/dork-forge",
-    "https://github.com/pedrodeivid/GhostScope"
-  ],
+  "OSINT & Open Source Intelligence": [],
   "Number Utilities & International": [],
   "Monitoring / Spy Apps": [],
   "Uncategorized": []

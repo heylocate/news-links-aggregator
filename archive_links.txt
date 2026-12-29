@@ -6622,3 +6622,8 @@ https://hackernoon.com/we-stress-test-banks-why-dont-we-stress-test-online-child
 https://www.howtogeek.com/foss-app-is-google-maps-frontend-that-needs-no-login-or-play-services/
 https://www.macworld.com/article/3319943/5-expert-tips-all-new-mac-users-need-to-know.html
 https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/
+https://github.com/ubden/ubiPos
+https://haveibeenpwned.com/Breach/LeakedCx
+https://haveibeenpwned.com/Breach/MR
+https://www.androidpolice.com/used-google-maps-without-internet-connection-for-week/
+https://www.techradar.com/pro/security/rogers-tv-and-internet-customers-affected-by-major-data-breach
