@@ -1,22 +1,25 @@
 {
   "Phone Lookup": [
-    "https://github.com/noshali2025/posbeast-caller-id-privacy"
+    "https://github.com/solothegamer007-beep/CallerLens",
+    "https://github.com/digitalai670-debug/pak-call-ai"
   ],
-  "Number / Device Tracking": [],
+  "Number / Device Tracking": [
+    "https://www.macworld.com/article/3317497/leave-frantic-wallet-searches-behind-with-this-3-pack-of-slim-tracker-cards-for-39-97.html"
+  ],
   "Parental Control": [],
   "Background Check": [],
   "People Search": [],
-  "Address Lookup": [],
+  "Address Lookup": [
+    "https://www.howtogeek.com/used-waze-instead-google-maps-for-month-went-back-for-one-thing/"
+  ],
   "Image Search": [],
   "Email Lookup": [],
   "Security & Anti-Abuse": [
-    "https://appleinsider.com/articles/26/12/29/google-gemini-models-stolen-in-major-ai-code-breach",
-    "https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/",
-    "https://www.recordedfuture.com/blog/vendor-data-breach"
+    "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+    "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
   ],
   "OSINT & Open Source Intelligence": [
-    "https://github.com/jtut3899-maker/snowshield-osint",
-    "https://github.com/shad0vvfax/osint-app"
+    "https://github.com/0xsecgui/0xsecgui"
   ],
   "Number Utilities & International": [],
   "Monitoring / Spy Apps": [],
