@@ -1,17 +1,14 @@
-## Parental Control
-https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement
-https://www.techspot.com/news/115171-snapchat-limit-teen-screen-time-overhaul-platform-under.html
-https://appleinsider.com/articles/26/12/30/snapchat-settles-child-safety-allegations-with-500-million-payouts
-https://thenextweb.com/news/snap-settlement-39-attorneys-general-teens-90-minute-limit
-https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement
+## Phone Lookup
+https://github.com/girishchinni95-rgb/daypilot-automation
 
-## People Search
-https://appleinsider.com/articles/26/12/30/how-to-remove-personal-information-from-the-internet-in-2027-with-incogni
+## Parental Control
+https://www.digitaltrends.com/social-media/snapchat-is-capping-teen-usage-at-90-minutes-a-day-and-curbing-late-night-scrolling-after-a-settlement-worth-up-to-500-million/
 
 ## Address Lookup
-https://www.androidpolice.com/i-drove-500-miles-with-google-maps-offline-one-feature-surprised-me/
-https://www.techradar.com/computing/websites-apps/my-jaw-physically-dropped-fake-5-star-google-maps-reviews-have-been-tricking-uk-tourists-into-visiting-a-manchester-puddle
+https://www.xda-developers.com/google-maps-habits-that-are-secretly-draining-your-phone-battery/
 
 ## Security & Anti-Abuse
-https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/
-https://haveibeenpwned.com/Breach/Vail
+https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/
+
+## OSINT & Open Source Intelligence
+https://github.com/ithinkimahacker/ithinkimahacker.github.io
