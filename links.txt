@@ -1,3 +1,15 @@
+## Phone Lookup
+https://github.com/ishandutta2007/Awesome-Caller-Id-Stir-Shaken-Verification
+
+## Address Lookup
+https://www.xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right/
+https://www.androidpolice.com/i-paid-20-a-year-for-sygic-to-replace-google-maps-on-highways-and-in-dead-zones/
+
 ## Security & Anti-Abuse
-https://www.techradar.com/computing/cyber-security/your-browser-is-storing-your-passwords-and-metas-muse-ai-wants-your-inbox-this-new-years-privacy-reset-locks-down-both
-https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html
+https://www.digitaltrends.com/computing/plaud-data-breach-private-recordings/
+https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
+https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/
+
+## OSINT & Open Source Intelligence
+https://github.com/vandrare/news-osint
+https://github.com/emanuelemauro/cybersecurity-portfolio
