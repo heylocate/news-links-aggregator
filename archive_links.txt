@@ -6667,3 +6667,5 @@ https://securityboulevard.com/2026/12/us-carriers-must-now-offer-a-free-sim-lock
 https://thenextweb.com/news/france-titres-data-breach-passport-id-website
 https://www.prnewswire.com/news-releases/shopview-adds-document-hr-and-safety-hubs-to-its-all-in-one-shop-management-software-for-heavy-duty-repair-shops-302977083.html
 https://www.techradar.com/pro/security/apache-software-foundation-reveals-data-breach-says-attackers-gained-access-to-internal-systems-and-backups
+https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html
+https://www.techradar.com/computing/cyber-security/your-browser-is-storing-your-passwords-and-metas-muse-ai-wants-your-inbox-this-new-years-privacy-reset-locks-down-both
