@@ -6677,3 +6677,6 @@ https://www.androidpolice.com/i-paid-20-a-year-for-sygic-to-replace-google-maps-
 https://www.digitaltrends.com/computing/plaud-data-breach-private-recordings/
 https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
 https://www.xda-developers.com/tested-google-maps-waze-here-wego-in-android-auto-for-week-only-one-got-the-basics-right/
+https://github.com/numenoreltd-lab/ttokttokcard-gemini-extension
+https://thenextweb.com/news/chemist-warehouse-data-breach-4300-customers-website-offline
+https://www.digitaltrends.com/computing/claude-shared-user-data-with-an-outside-firm-for-years-and-you-probably-never-noticed/
